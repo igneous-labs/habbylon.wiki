@@ -1,0 +1,1 @@
+- [Pixel Art SpriteMaps and Responsive Design](https://forum.babylonjs.com/t/pixel-art-spritemaps-and-responsive-design/29593)

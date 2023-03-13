@@ -1,1 +1,3 @@
 - [Pixel Art SpriteMaps and Responsive Design](https://forum.babylonjs.com/t/pixel-art-spritemaps-and-responsive-design/29593)
+- [Sprites Introduction](https://doc.babylonjs.com/features/featuresDeepDive/sprites/sprites_introduction)
+- [Sprite Map Animations](https://doc.babylonjs.com/features/featuresDeepDive/sprites/sprite_map_animations)
